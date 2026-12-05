@@ -1,0 +1,16 @@
+resolution: 512
+num_generated_frames_per_clip: 16
+fps: 25
+num_init_past_frames: 16
+num_past_frames: 16
+inference_steps: 20
+cfg_scale: 3.5
+cfg_scale_au: 3.5
+weight_dtype: bf16
+enable_xformers_memory_efficient_attention: true
+
+model_name_or_path: jiayi990501/AUHead-landmark
+vae: stabilityai/sd-vae-ft-mse
+wav2vec: facebook/wav2vec2-base-960h
+emotion2vec: iic/emotion2vec_plus_large
+misc_model_dir: checkpoints
